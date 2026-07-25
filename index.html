@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Café - Experience the Art of Coffee</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Our Café</h1>
+            <p class="hero-subtitle">Experience the taste of our delicious menu</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#order" class="btn btn-secondary">Order Online</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Navigation -->
+    <nav class="category-nav">
+        <div class="container">
+            <ul class="category-list">
+                <li class="category-item">
+                    <a href="#coffee" class="category-link active" data-category="coffee">Coffee</a>
+                </li>
+                <li class="category-item">
+                    <a href="#breakfast" class="category-link" data-category="breakfast">Breakfast</a>
+                </li>
+                <li class="category-item">
+                    <a href="#main-course" class="category-link" data-category="main-course">Main Courses</a>
+                </li>
+                <li class="category-item">
+                    <a href="#desserts" class="category-link" data-category="desserts">Desserts</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="menu-layout">
+                <!-- Left Side: Menu Content -->
+                <div class="menu-content">
+                    
+                    <!-- Coffee Section -->
+                    <div class="category-section active" id="coffee">
+                        <h2 class="section-title">Coffee</h2>
+                        <div class="menu-cards">
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400&q=80" alt="Espresso">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Espresso</h3>
+                                    <p class="card-description">Rich and bold Italian classic</p>
+                                    <p class="card-price">$2.50</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&q=80" alt="Cappuccino">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Cappuccino</h3>
+                                    <p class="card-description">Espresso with steamed milk foam</p>
+                                    <p class="card-price">$3.50</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80" alt="Latte">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Latte</h3>
+                                    <p class="card-description">Smooth espresso with velvety milk</p>
+                                    <p class="card-price">$4.30</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=400&q=80" alt="Mocha">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Mocha</h3>
+                                    <p class="card-description">Chocolate meets coffee perfection</p>
+                                    <p class="card-price">$4.50</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400&q=80" alt="Americano">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Americano</h3>
+                                    <p class="card-description">Espresso diluted with hot water</p>
+                                    <p class="card-price">$3.00</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=400&q=80" alt="Macchiato">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Macchiato</h3>
+                                    <p class="card-description">Espresso marked with foam</p>
+                                    <p class="card-price">$3.20</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Breakfast Section -->
+                    <div class="category-section" id="breakfast">
+                        <h2 class="section-title">Breakfast</h2>
+                        <div class="menu-cards">
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400&q=80" alt="Croissant">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Butter Croissant</h3>
+                                    <p class="card-description">Flaky French pastry, freshly baked</p>
+                                    <p class="card-price">$3.50</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=400&q=80" alt="Avocado Toast">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Avocado Toast</h3>
+                                    <p class="card-description">Smashed avocado on sourdough</p>
+                                    <p class="card-price">$8.50</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&q=80" alt="Pancakes">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Fluffy Pancakes</h3>
+                                    <p class="card-description">Stack of three with maple syrup</p>
+                                    <p class="card-price">$9.00</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1608039829572-78524f79c4c7?w=400&q=80" alt="Eggs Benedict">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Eggs Benedict</h3>
+                                    <p class="card-description">Poached eggs with hollandaise sauce</p>
+                                    <p class="card-price">$11.50</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?w=400&q=80" alt="Breakfast Burrito">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Breakfast Burrito</h3>
+                                    <p class="card-description">Eggs, cheese, bacon in tortilla</p>
+                                    <p class="card-price">$10.00</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80" alt="Granola Bowl">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Granola Bowl</h3>
+                                    <p class="card-description">Yogurt, fresh fruits and honey</p>
+                                    <p class="card-price">$7.50</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Main Course Section -->
+                    <div class="category-section" id="main-course">
+                        <h2 class="section-title">Main Courses</h2>
+                        <div class="menu-cards">
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80" alt="Margherita Pizza">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Margherita Pizza</h3>
+                                    <p class="card-description">Classic tomato, mozzarella, basil</p>
+                                    <p class="card-price">$14.00</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&q=80" alt="Caesar Salad">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Caesar Salad</h3>
+                                    <p class="card-description">Crisp romaine with parmesan</p>
+                                    <p class="card-price">$12.50</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&q=80" alt="Grilled Chicken">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Grilled Chicken</h3>
+                                    <p class="card-description">Herbs marinated with vegetables</p>
+                                    <p class="card-price">$16.00</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400&q=80" alt="Pasta Carbonara">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Pasta Carbonara</h3>
+                                    <p class="card-description">Creamy Italian pasta perfection</p>
+                                    <p class="card-price">$15.50</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=400&q=80" alt="Classic Burger">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Classic Burger</h3>
+                                    <p class="card-description">Beef patty with cheese and fries</p>
+                                    <p class="card-price">$13.00</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400&q=80" alt="Seafood Platter">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Seafood Platter</h3>
+                                    <p class="card-description">Fresh catch of the day</p>
+                                    <p class="card-price">$22.00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Desserts Section -->
+                    <div class="category-section" id="desserts">
+                        <h2 class="section-title">Desserts</h2>
+                        <div class="menu-cards">
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80" alt="Chocolate Cake">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Chocolate Cake</h3>
+                                    <p class="card-description">Rich dark chocolate layered cake</p>
+                                    <p class="card-price">$7.50</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&q=80" alt="Cheesecake">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">NY Cheesecake</h3>
+                                    <p class="card-description">Creamy classic with berry sauce</p>
+                                    <p class="card-price">$8.00</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&q=80" alt="Tiramisu">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Tiramisu</h3>
+                                    <p class="card-description">Italian coffee-flavored dessert</p>
+                                    <p class="card-price">$8.50</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80" alt="Ice Cream">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Artisan Ice Cream</h3>
+                                    <p class="card-description">Three scoops of your choice</p>
+                                    <p class="card-price">$6.50</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=400&q=80" alt="Brownie">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Fudge Brownie</h3>
+                                    <p class="card-description">Warm brownie with vanilla ice cream</p>
+                                    <p class="card-price">$7.00</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=400&q=80" alt="Macarons">
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">French Macarons</h3>
+                                    <p class="card-description">Assorted flavors, box of 6</p>
+                                    <p class="card-price">$9.00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right Side: Featured Card -->
+                <div class="featured-card">
+                    <div class="featured-image">
+                        <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?w=600&q=80" alt="Special Combo">
+                    </div>
+                    <div class="featured-content">
+                        <h3 class="featured-title">Special Combo</h3>
+                        <p class="featured-description">Enjoy any meal with a coffee of your choice</p>
+                        <div class="featured-badge">★</div>
+                        <a href="#order" class="btn btn-featured">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Premium Café. Crafted with passion for coffee lovers.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
